@@ -1,0 +1,12 @@
+{
+  "domain": "openclaw_conversation",
+  "name": "OpenClaw Conversation",
+  "codeowners": ["@troykelly"],
+  "config_flow": true,
+  "dependencies": [],
+  "documentation": "https://github.com/troykelly/hass-openclaw-conversation",
+  "iot_class": "local_push",
+  "issue_tracker": "https://github.com/troykelly/hass-openclaw-conversation/issues",
+  "requirements": ["websockets>=12.0"],
+  "version": "0.1.0"
+}

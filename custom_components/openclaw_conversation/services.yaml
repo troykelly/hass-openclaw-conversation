@@ -1,0 +1,3 @@
+# OpenClaw Conversation does not register standalone services.
+# All interaction occurs through the standard Assist pipeline conversation
+# interface via the ConversationEntity.

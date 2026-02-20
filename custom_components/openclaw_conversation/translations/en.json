@@ -1,0 +1,47 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "Connect to OpenClaw",
+        "description": "Enter the WebSocket URL and authentication token for your OpenClaw instance.",
+        "data": {
+          "ws_url": "WebSocket URL",
+          "token": "API Token / JWT",
+          "agent_id": "Default Agent ID (optional)",
+          "device_name": "Device Name (optional)"
+        },
+        "data_description": {
+          "ws_url": "The WebSocket endpoint URL, e.g. ws://192.168.1.100:3000/ws/conversation",
+          "token": "Your OpenClaw JWT token or API key for authentication.",
+          "agent_id": "If set, all conversations will be routed to this specific agent.",
+          "device_name": "A friendly name for this device, sent as context to the agent."
+        }
+      }
+    },
+    "error": {
+      "cannot_connect": "Could not connect to the OpenClaw server. Check the URL and token.",
+      "invalid_url": "The URL must start with ws:// or wss://."
+    },
+    "abort": {
+      "already_configured": "This OpenClaw instance is already configured."
+    }
+  },
+  "options": {
+    "step": {
+      "init": {
+        "title": "OpenClaw Options",
+        "description": "Reconfigure agent routing and service call permissions.",
+        "data": {
+          "agent_id": "Default Agent ID",
+          "device_name": "Device Name",
+          "allowed_domains": "Allowed Service Call Domains"
+        },
+        "data_description": {
+          "agent_id": "If set, all conversations will be routed to this specific agent.",
+          "device_name": "A friendly name for this device, sent as context to the agent.",
+          "allowed_domains": "Comma-separated list of HA domains the agent is allowed to control (e.g. light, switch, climate)."
+        }
+      }
+    }
+  }
+}
